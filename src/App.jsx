@@ -1,10 +1,10 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useLocation, Routes, Route } from 'react-router-dom';
 import AppShell from './components/layout/AppShell';
-import LandingPage from './pages/LandingPage';
-import AssessmentPage from './pages/AssessmentPage';
-import DashboardPage from './pages/DashboardPage';
-import CareerDetailsPage from './pages/CareerDetailsPage';
+import LandingPage from './views/LandingPage';
+import AssessmentPage from './views/AssessmentPage';
+import DashboardPage from './views/DashboardPage';
+import CareerDetailsPage from './views/CareerDetailsPage';
 
 const PageWrapper = ({ children }) => (
   <motion.div
